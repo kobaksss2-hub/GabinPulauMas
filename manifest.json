@@ -1,12 +1,12 @@
 {
-  "name": "Admin Es Gabin",
+  "name": "Admin Es Gabin Lumer",
   "short_name": "Admin Gabin",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#F8FAFC",
-  "theme_color": "#0284C7",
+  "background_color": "#0C0E11",
+  "theme_color": "#0C0E11",
   "icons": [
     {
       "src": "./icon-192.png",
